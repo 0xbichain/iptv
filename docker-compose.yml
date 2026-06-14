@@ -1,0 +1,13 @@
+services:
+  iptv:
+    build: .
+    container_name: gasnonton
+    restart: unless-stopped
+    ports:
+      - "4231:4231"
+    volumes:
+      # Persist channel custom + allow update channels.json tanpa rebuild
+      - ./data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PORT=4231

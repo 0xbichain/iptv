@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Build output
+.next
+out
+
+# Git
+.git
+.gitignore
+
+# Dev / IDE
+.cursor
+.vscode
+*.md
+
+# Large M3U sources (channels already in data/channels.json)
+scripts/input*.m3u
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env (inject at runtime)
+.env
+.env.*
